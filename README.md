@@ -1,55 +1,16 @@
-## 🌀 Conjecture de Syracuse — Visualisation en Python
+# Conjecture de Syracuse
 
-Ce projet permet d’**explorer la conjecture de Syracuse** à partir d’un **nombre entier positif**.
-Il affiche la **séquence** générée, des statistiques utiles comme le **temps de vol** et l’**altitude maximale**, et trace un **graphique** interactif de la trajectoire avec matplotlib.
+Script Python pour explorer la suite de Syracuse et la tracer avec Matplotlib. À partir d’un entier supérieur à 1, le script divise les valeurs paires par deux et remplace les valeurs impaires par `3n + 1`, jusqu’à atteindre 1.
 
-#### 📦 Fonctionnalités
-- Validation de l’**entrée utilisateur**
+## Lancer le script
 
-- Calcul de la **suite de Syracuse**
+Depuis la racine du dépôt, avec Python 3 :
 
-- Affichage des **statistiques** :
+```bash
+python -m pip install matplotlib
+python conjecture.py
+```
 
-  - **Nombre d’étapes**
+Saisissez un entier, par exemple `6`. Le script affiche le nombre d’étapes, l’altitude maximale et le nombre de valeurs strictement supérieures à la valeur de départ (appelé « temps de vol » dans le script). La liste et le graphique s’arrêtent avant le `1` final. Le graphique nécessite un environnement capable d’afficher une fenêtre Matplotlib.
 
-  - **Altitude maximale**
-
-  - **Temps de vol** (nombre d’étapes au-dessus de la valeur initiale)
-
-- **Visualisation graphique** avec matplotlib 
-
-#### 🚀 Installation
-Assurez-vous d’avoir **Python 3** installé, puis **installez la bibliothèque nécessaire** :
-
-    pip install matplotlib
-
-Pour lancer le script : 
-
-    python conjecture.py
-
-#### 🧱Structure du code
-- **ask_for_number()** : demande et valide l’entrée utilisateur
-- **syracuse_sequence(n)** : génère la suite et calcule le temps de vol
-- **display_syracuse_sequence()** : affiche les résultats
-- **plot_syracuse()** : trace le graphique avec matplotlib
-- **main()** : point d’entrée du programme
-
-#### 🧠 À propos de la conjecture
-La **conjecture de Syracuse** stipule que pour tout **entier positif**, la suite définie par :
-
-𝑛
-→
-𝑛
-/
-2
- si 
-𝑛
- est pair
-
-𝑛
-→
-3
-𝑛+
-1 si 
-𝑛
- est impair 
+Le script explore les trajectoires choisies ; il ne démontre pas la conjecture.
